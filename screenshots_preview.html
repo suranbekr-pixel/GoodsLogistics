@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<title>GoodsLogistics: 42 API Скриншоттор галереясы</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background: #0f172a; color: #f8fafc; padding: 24px; }
+  h1 { font-size: 28px; margin-bottom: 8px; color: #38bdf8; }
+  p.subtitle { color: #94a3b8; margin-bottom: 24px; font-size: 15px; }
+  .stats { display: flex; gap: 16px; margin-bottom: 24px; }
+  .stat-card { background: #1e293b; padding: 16px 24px; border-radius: 8px; border: 1px solid #334155; }
+  .stat-num { font-size: 28px; font-weight: bold; color: #10b981; }
+  .stat-label { color: #94a3b8; font-size: 13px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(440px, 1fr)); gap: 20px; }
+  .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; overflow: hidden; transition: transform 0.15s ease; }
+  .card:hover { transform: translateY(-3px); border-color: #38bdf8; }
+  .card img { width: 100%; display: block; border-bottom: 1px solid #334155; }
+  .card-body { padding: 14px 16px; display: flex; justify-content: space-between; align-items: center; }
+  .card-title { font-weight: 600; font-size: 14px; color: #e2e8f0; }
+  .badge { padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: 600; text-transform: uppercase; }
+  .badge.GET { background: #065f46; color: #34d399; }
+  .badge.POST { background: #78350f; color: #fbbf24; }
+  .badge.PUT { background: #1e3a8a; color: #60a5fa; }
+  .badge.DELETE { background: #7f1d1d; color: #f87171; }
+</style>
+</head>
+<body>
+  <h1>GoodsLogistics: ДЗ 1 — 42 API Скриншоттор Галереясы</h1>
+  <p class="subtitle">Мугалимге (Марлен агай) тапшыруу үчүн даярдалган толук 42 эндпоинттин отчету</p>
+
+  <div class="stats">
+    <div class="stat-card">
+      <div class="stat-num">42 / 42</div>
+      <div class="stat-label">Бардык эндпоинттер</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">Ийгиликтүү (200 OK)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">7 Модель</div>
+      <div class="stat-label">User, Cat, City, Store, Prod, Rev, Order</div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <a href="screenshots/01_post_Регистрация_buyer_(user1).png" target="_blank">
+        <img src="screenshots/01_post_Регистрация_buyer_(user1).png" alt="#1 Регистрация buyer (user1)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#01: Регистрация buyer (user1)</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/02_post_Логин_user1_жана_токен_алуу.png" target="_blank">
+        <img src="screenshots/02_post_Логин_user1_жана_токен_алуу.png" alt="#2 Логин user1 жана токен алуу">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#02: Логин user1 жана токен алуу</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/03_post_Регистрация_seller_(seller1).png" target="_blank">
+        <img src="screenshots/03_post_Регистрация_seller_(seller1).png" alt="#3 Регистрация seller (seller1)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#03: Регистрация seller (seller1)</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/04_post_Регистрация_courier_(courier1).png" target="_blank">
+        <img src="screenshots/04_post_Регистрация_courier_(courier1).png" alt="#4 Регистрация courier (courier1)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#04: Регистрация courier (courier1)</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/05_post_Регистрация_manager_(manager1).png" target="_blank">
+        <img src="screenshots/05_post_Регистрация_manager_(manager1).png" alt="#5 Регистрация manager (manager1)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#05: Регистрация manager (manager1)</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/06_post_Токенди_жаңылоо_(Refresh_token).png" target="_blank">
+        <img src="screenshots/06_post_Токенди_жаңылоо_(Refresh_token).png" alt="#6 Токенди жаңылоо (Refresh token)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#06: Токенди жаңылоо (Refresh token)</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/07_post_Системадан_чыгуу_(Logout).png" target="_blank">
+        <img src="screenshots/07_post_Системадан_чыгуу_(Logout).png" alt="#7 Системадан чыгуу (Logout)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#07: Системадан чыгуу (Logout)</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/08_post_Түз_колдонуучу_түзүү_(POST_user).png" target="_blank">
+        <img src="screenshots/08_post_Түз_колдонуучу_түзүү_(POST_user).png" alt="#8 Түз колдонуучу түзүү (POST user)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#08: Түз колдонуучу түзүү (POST user)</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/09_get_Бардык_колдонуучулардын_тизмеси_(GET_users).png" target="_blank">
+        <img src="screenshots/09_get_Бардык_колдонуучулардын_тизмеси_(GET_users).png" alt="#9 Бардык колдонуучулардын тизмеси (GET users)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#09: Бардык колдонуучулардын тизмеси (GET users)</span>
+        <span class="badge GET">GET 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/10_get_Колдонуучунун_деталдары_(GET_user_1).png" target="_blank">
+        <img src="screenshots/10_get_Колдонуучунун_деталдары_(GET_user_1).png" alt="#10 Колдонуучунун деталдары (GET user 1)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#10: Колдонуучунун деталдары (GET user 1)</span>
+        <span class="badge GET">GET 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/11_put_Колдонуучуну_өзгөртүү_(PUT_user_2).png" target="_blank">
+        <img src="screenshots/11_put_Колдонуучуну_өзгөртүү_(PUT_user_2).png" alt="#11 Колдонуучуну өзгөртүү (PUT user 2)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#11: Колдонуучуну өзгөртүү (PUT user 2)</span>
+        <span class="badge PUT">PUT 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/12_delete_Колдонуучуну_өчүрүү_(DELETE_user_2).png" target="_blank">
+        <img src="screenshots/12_delete_Колдонуучуну_өчүрүү_(DELETE_user_2).png" alt="#12 Колдонуучуну өчүрүү (DELETE user 2)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#12: Колдонуучуну өчүрүү (DELETE user 2)</span>
+        <span class="badge DELETE">DELETE 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/13_post_Категория_1_түзүү_(Электроника).png" target="_blank">
+        <img src="screenshots/13_post_Категория_1_түзүү_(Электроника).png" alt="#13 Категория 1 түзүү (Электроника)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#13: Категория 1 түзүү (Электроника)</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/14_post_Категория_2_түзүү_(Кийим-кече).png" target="_blank">
+        <img src="screenshots/14_post_Категория_2_түзүү_(Кийим-кече).png" alt="#14 Категория 2 түзүү (Кийим-кече)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#14: Категория 2 түзүү (Кийим-кече)</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/15_get_Бардык_категориялардын_тизмеси_(GET_category).png" target="_blank">
+        <img src="screenshots/15_get_Бардык_категориялардын_тизмеси_(GET_category).png" alt="#15 Бардык категориялардын тизмеси (GET category)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#15: Бардык категориялардын тизмеси (GET category)</span>
+        <span class="badge GET">GET 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/16_get_Категория_деталдары_(GET_category_1).png" target="_blank">
+        <img src="screenshots/16_get_Категория_деталдары_(GET_category_1).png" alt="#16 Категория деталдары (GET category 1)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#16: Категория деталдары (GET category 1)</span>
+        <span class="badge GET">GET 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/17_put_Категорияны_жаңыртуу_(PUT_category_2).png" target="_blank">
+        <img src="screenshots/17_put_Категорияны_жаңыртуу_(PUT_category_2).png" alt="#17 Категорияны жаңыртуу (PUT category 2)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#17: Категорияны жаңыртуу (PUT category 2)</span>
+        <span class="badge PUT">PUT 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/18_delete_Категорияны_өчүрүү_(DELETE_category_2).png" target="_blank">
+        <img src="screenshots/18_delete_Категорияны_өчүрүү_(DELETE_category_2).png" alt="#18 Категорияны өчүрүү (DELETE category 2)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#18: Категорияны өчүрүү (DELETE category 2)</span>
+        <span class="badge DELETE">DELETE 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/19_post_Шаар_1_түзүү_(Бишкек).png" target="_blank">
+        <img src="screenshots/19_post_Шаар_1_түзүү_(Бишкек).png" alt="#19 Шаар 1 түзүү (Бишкек)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#19: Шаар 1 түзүү (Бишкек)</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/20_post_Шаар_2_түзүү_(Ош).png" target="_blank">
+        <img src="screenshots/20_post_Шаар_2_түзүү_(Ош).png" alt="#20 Шаар 2 түзүү (Ош)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#20: Шаар 2 түзүү (Ош)</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/21_get_Бардык_шаарлардын_тизмеси_(GET_city).png" target="_blank">
+        <img src="screenshots/21_get_Бардык_шаарлардын_тизмеси_(GET_city).png" alt="#21 Бардык шаарлардын тизмеси (GET city)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#21: Бардык шаарлардын тизмеси (GET city)</span>
+        <span class="badge GET">GET 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/22_get_Шаардын_деталдары_(GET_city_1).png" target="_blank">
+        <img src="screenshots/22_get_Шаардын_деталдары_(GET_city_1).png" alt="#22 Шаардын деталдары (GET city 1)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#22: Шаардын деталдары (GET city 1)</span>
+        <span class="badge GET">GET 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/23_put_Шаарды_жаңыртуу_(PUT_city_2).png" target="_blank">
+        <img src="screenshots/23_put_Шаарды_жаңыртуу_(PUT_city_2).png" alt="#23 Шаарды жаңыртуу (PUT city 2)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#23: Шаарды жаңыртуу (PUT city 2)</span>
+        <span class="badge PUT">PUT 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/24_delete_Шаарды_өчүрүү_(DELETE_city_2).png" target="_blank">
+        <img src="screenshots/24_delete_Шаарды_өчүрүү_(DELETE_city_2).png" alt="#24 Шаарды өчүрүү (DELETE city 2)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#24: Шаарды өчүрүү (DELETE city 2)</span>
+        <span class="badge DELETE">DELETE 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/25_post_Дүкөн_1_түзүү_(ТехноДом).png" target="_blank">
+        <img src="screenshots/25_post_Дүкөн_1_түзүү_(ТехноДом).png" alt="#25 Дүкөн 1 түзүү (ТехноДом)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#25: Дүкөн 1 түзүү (ТехноДом)</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/26_post_Дүкөн_2_түзүү_(SmartStore).png" target="_blank">
+        <img src="screenshots/26_post_Дүкөн_2_түзүү_(SmartStore).png" alt="#26 Дүкөн 2 түзүү (SmartStore)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#26: Дүкөн 2 түзүү (SmartStore)</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/27_get_Бардык_дүкөндөрдүн_тизмеси_(GET_store).png" target="_blank">
+        <img src="screenshots/27_get_Бардык_дүкөндөрдүн_тизмеси_(GET_store).png" alt="#27 Бардык дүкөндөрдүн тизмеси (GET store)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#27: Бардык дүкөндөрдүн тизмеси (GET store)</span>
+        <span class="badge GET">GET 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/28_get_Дүкөндүн_деталдары_(GET_store_1).png" target="_blank">
+        <img src="screenshots/28_get_Дүкөндүн_деталдары_(GET_store_1).png" alt="#28 Дүкөндүн деталдары (GET store 1)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#28: Дүкөндүн деталдары (GET store 1)</span>
+        <span class="badge GET">GET 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/29_put_Дүкөндү_өзгөртүү_(PUT_store_2).png" target="_blank">
+        <img src="screenshots/29_put_Дүкөндү_өзгөртүү_(PUT_store_2).png" alt="#29 Дүкөндү өзгөртүү (PUT store 2)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#29: Дүкөндү өзгөртүү (PUT store 2)</span>
+        <span class="badge PUT">PUT 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/30_delete_Дүкөндү_өчүрүү_(DELETE_store_2).png" target="_blank">
+        <img src="screenshots/30_delete_Дүкөндү_өчүрүү_(DELETE_store_2).png" alt="#30 Дүкөндү өчүрүү (DELETE store 2)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#30: Дүкөндү өчүрүү (DELETE store 2)</span>
+        <span class="badge DELETE">DELETE 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/31_post_Товар_1_түзүү_(Samsung_S24_Ultra).png" target="_blank">
+        <img src="screenshots/31_post_Товар_1_түзүү_(Samsung_S24_Ultra).png" alt="#31 Товар 1 түзүү (Samsung S24 Ultra)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#31: Товар 1 түзүү (Samsung S24 Ultra)</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/32_post_Товар_2_түзүү_(MacBook_Air_M3).png" target="_blank">
+        <img src="screenshots/32_post_Товар_2_түзүү_(MacBook_Air_M3).png" alt="#32 Товар 2 түзүү (MacBook Air M3)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#32: Товар 2 түзүү (MacBook Air M3)</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/33_get_Бардык_товарлардын_тизмеси_(GET_product).png" target="_blank">
+        <img src="screenshots/33_get_Бардык_товарлардын_тизмеси_(GET_product).png" alt="#33 Бардык товарлардын тизмеси (GET product)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#33: Бардык товарлардын тизмеси (GET product)</span>
+        <span class="badge GET">GET 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/34_get_Товардын_деталдары_(GET_product_1).png" target="_blank">
+        <img src="screenshots/34_get_Товардын_деталдары_(GET_product_1).png" alt="#34 Товардын деталдары (GET product 1)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#34: Товардын деталдары (GET product 1)</span>
+        <span class="badge GET">GET 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/35_put_Товарды_жаңыртуу_(PUT_product_2).png" target="_blank">
+        <img src="screenshots/35_put_Товарды_жаңыртуу_(PUT_product_2).png" alt="#35 Товарды жаңыртуу (PUT product 2)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#35: Товарды жаңыртуу (PUT product 2)</span>
+        <span class="badge PUT">PUT 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/36_delete_Товарды_өчүрүү_(DELETE_product_2).png" target="_blank">
+        <img src="screenshots/36_delete_Товарды_өчүрүү_(DELETE_product_2).png" alt="#36 Товарды өчүрүү (DELETE product 2)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#36: Товарды өчүрүү (DELETE product 2)</span>
+        <span class="badge DELETE">DELETE 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/37_post_Пикир_калтыруу_(POST_review).png" target="_blank">
+        <img src="screenshots/37_post_Пикир_калтыруу_(POST_review).png" alt="#37 Пикир калтыруу (POST review)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#37: Пикир калтыруу (POST review)</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/38_get_Бардык_пикирлердин_тизмеси_(GET_review).png" target="_blank">
+        <img src="screenshots/38_get_Бардык_пикирлердин_тизмеси_(GET_review).png" alt="#38 Бардык пикирлердин тизмеси (GET review)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#38: Бардык пикирлердин тизмеси (GET review)</span>
+        <span class="badge GET">GET 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/39_get_Пикирдин_деталдары_(GET_review_1).png" target="_blank">
+        <img src="screenshots/39_get_Пикирдин_деталдары_(GET_review_1).png" alt="#39 Пикирдин деталдары (GET review 1)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#39: Пикирдин деталдары (GET review 1)</span>
+        <span class="badge GET">GET 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/40_post_Жаңы_заказ_түзүү_(POST_order).png" target="_blank">
+        <img src="screenshots/40_post_Жаңы_заказ_түзүү_(POST_order).png" alt="#40 Жаңы заказ түзүү (POST order)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#40: Жаңы заказ түзүү (POST order)</span>
+        <span class="badge POST">POST 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/41_get_Бардык_заказдардын_тизмеси_(GET_order).png" target="_blank">
+        <img src="screenshots/41_get_Бардык_заказдардын_тизмеси_(GET_order).png" alt="#41 Бардык заказдардын тизмеси (GET order)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#41: Бардык заказдардын тизмеси (GET order)</span>
+        <span class="badge GET">GET 200</span>
+      </div>
+    </div>
+    <div class="card">
+      <a href="screenshots/42_get_Заказдын_деталдары_(GET_order_1).png" target="_blank">
+        <img src="screenshots/42_get_Заказдын_деталдары_(GET_order_1).png" alt="#42 Заказдын деталдары (GET order 1)">
+      </a>
+      <div class="card-body">
+        <span class="card-title">#42: Заказдын деталдары (GET order 1)</span>
+        <span class="badge GET">GET 200</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
